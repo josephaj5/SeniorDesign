@@ -113,7 +113,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -3442,7 +3441,7 @@
 	(footprint "ki_Footprints:LAUNCHXL-F28P55X_BottomHalf"
 		(layer "F.Cu")
 		(uuid "66dcc178-bab3-43bb-a9ad-89d6db394c69")
-		(at 111.275 155 90)
+		(at 105.62 141.68 90)
 		(property "Reference" "U3"
 			(at 0.015 -4.04 90)
 			(unlocked yes)

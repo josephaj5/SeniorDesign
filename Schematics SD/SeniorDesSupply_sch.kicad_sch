@@ -814,7 +814,7 @@
 		(uuid "cac65649-63f1-4658-847b-8239b72a2a70")
 	)
 	(junction
-		(at 163.83 52.705)
+		(at 133.35 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f167a818-d5c6-4790-b126-6c7f7c54f6a7")
@@ -881,7 +881,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.845 52.705) (xy 163.83 52.705)
+			(xy 126.365 55.88) (xy 133.35 55.88)
 		)
 		(stroke
 			(width 0)
@@ -891,7 +891,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 50.165) (xy 163.83 52.705)
+			(xy 133.35 53.34) (xy 133.35 55.88)
 		)
 		(stroke
 			(width 0)
@@ -941,7 +941,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.845 64.135) (xy 163.83 64.135)
+			(xy 126.365 67.31) (xy 133.35 67.31)
 		)
 		(stroke
 			(width 0)
@@ -961,7 +961,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 64.135) (xy 163.83 66.675)
+			(xy 133.35 67.31) (xy 133.35 69.85)
 		)
 		(stroke
 			(width 0)
@@ -971,7 +971,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 52.705) (xy 166.37 52.705)
+			(xy 133.35 55.88) (xy 135.89 55.88)
 		)
 		(stroke
 			(width 0)
@@ -1005,7 +1005,7 @@
 	)
 	(global_label "CURRENT_IN"
 		(shape passive)
-		(at 166.37 52.705 0)
+		(at 135.89 55.88 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1015,7 +1015,7 @@
 		)
 		(uuid "eaa7ecea-fc5b-4f2e-a9c0-9be7b0072e71")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.7344 52.705 0)
+			(at 149.2544 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1029,7 +1029,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 163.83 66.675 0)
+		(at 133.35 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1040,7 +1040,7 @@
 		(fields_autoplaced yes)
 		(uuid "12602c4b-128e-48a7-bd9e-92bd7c4eb169")
 		(property "Reference" "#PWR04"
-			(at 163.83 73.025 0)
+			(at 133.35 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1051,7 +1051,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 163.83 71.12 0)
+			(at 133.35 74.295 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1061,7 +1061,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 66.675 0)
+			(at 133.35 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1072,7 +1072,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 66.675 0)
+			(at 133.35 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1083,7 +1083,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 163.83 66.675 0)
+			(at 133.35 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1107,7 +1107,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 151.765 64.135 180)
+		(at 121.285 67.31 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1118,7 +1118,7 @@
 		(fields_autoplaced yes)
 		(uuid "24d26217-44f0-488e-a4e5-12da899eac5d")
 		(property "Reference" "Ground1"
-			(at 151.765 57.785 0)
+			(at 121.285 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1128,7 +1128,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01"
-			(at 151.765 60.325 0)
+			(at 121.285 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1138,7 +1138,7 @@
 			)
 		)
 		(property "Footprint" "Connector:Banana_Jack_1Pin"
-			(at 151.765 64.135 0)
+			(at 121.285 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1149,7 +1149,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.765 64.135 0)
+			(at 121.285 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1160,7 +1160,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 151.765 64.135 0)
+			(at 121.285 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1262,7 +1262,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 151.765 52.705 180)
+		(at 121.285 55.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1273,7 +1273,7 @@
 		(fields_autoplaced yes)
 		(uuid "74ca6ae7-522f-44e4-b9f4-441e882b8caa")
 		(property "Reference" "200V1"
-			(at 151.765 46.99 0)
+			(at 121.285 50.165 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1283,7 +1283,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01"
-			(at 151.765 49.53 0)
+			(at 121.285 52.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1293,7 +1293,7 @@
 			)
 		)
 		(property "Footprint" "Connector:Banana_Jack_1Pin"
-			(at 151.765 52.705 0)
+			(at 121.285 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1304,7 +1304,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.765 52.705 0)
+			(at 121.285 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1315,7 +1315,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 151.765 52.705 0)
+			(at 121.285 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1495,7 +1495,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 163.83 50.165 0)
+		(at 133.35 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1506,7 +1506,7 @@
 		(fields_autoplaced yes)
 		(uuid "ca5b1250-25cb-4ce6-8f3b-8dcc132effea")
 		(property "Reference" "#PWR03"
-			(at 163.83 53.975 0)
+			(at 133.35 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1517,7 +1517,7 @@
 			)
 		)
 		(property "Value" "+200V"
-			(at 163.83 45.085 0)
+			(at 133.35 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1527,7 +1527,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 50.165 0)
+			(at 133.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1538,7 +1538,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 50.165 0)
+			(at 133.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1549,7 +1549,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 163.83 50.165 0)
+			(at 133.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
