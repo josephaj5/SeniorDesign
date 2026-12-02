@@ -1,0 +1,198 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "515231e7-0b0d-4fe1-8171-6c9ff69c7e81")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 27.94 84.455)
+		(size 64.77 19.685)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2f680cd6-4b97-4072-a7ed-35f05eb6673c")
+		(property "Sheetname" "Sensing Control"
+			(at 27.94 83.7434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SeniorDesSensing_sch.kicad_sch"
+			(at 27.94 104.7246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SeniorDesign"
+				(path "/515231e7-0b0d-4fe1-8171-6c9ff69c7e81"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 148.59 33.02)
+		(size 92.71 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7268a09e-8a81-4bbb-a07e-ff69b54310e5")
+		(property "Sheetname" "Power Stage"
+			(at 148.59 32.3084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SeniorDesPower_sch.kicad_sch"
+			(at 148.59 55.1946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SeniorDesign"
+				(path "/515231e7-0b0d-4fe1-8171-6c9ff69c7e81"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 147.955 81.915)
+		(size 103.505 22.225)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7de7f18c-66f0-4409-b811-47e3b6c08f34")
+		(property "Sheetname" "Power Supplies"
+			(at 147.955 81.2034 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SeniorDesSupply_sch.kicad_sch"
+			(at 147.955 104.7246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SeniorDesign"
+				(path "/515231e7-0b0d-4fe1-8171-6c9ff69c7e81"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.67 33.655)
+		(size 71.755 19.685)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cc51033c-9f9c-4bcb-92ca-da0e787bc572")
+		(property "Sheetname" "Gate Driver"
+			(at 26.67 32.9434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SeniorDesGate_sch.kicad_sch"
+			(at 26.67 53.9246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SeniorDesign"
+				(path "/515231e7-0b0d-4fe1-8171-6c9ff69c7e81"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
