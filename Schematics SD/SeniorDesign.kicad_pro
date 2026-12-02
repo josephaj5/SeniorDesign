@@ -429,7 +429,7 @@
         "uuid": "515231e7-0b0d-4fe1-8171-6c9ff69c7e81"
       }
     ],
-    "used_designators": "GateDriver1,R_SS1-3,HS1,Q1,R1,IC1,#PWR1-19,U1,C1,C_T1-3,R_T1-3,C_by1,C_a1,D1,BR1,Bootstrap1,C_b1,LS1,PowerSupply1",
+    "used_designators": "GateDriver1,R_SS1-3,HS1-3,C_in1-3,Q1,R1,IC1,#PWR1-19,U1,C1,C_T1-3,R_T1-3,C_by1,C_a1,D1,BR1,Bootstrap1,C_b1,LS1,PowerSupply1,L1-2",
     "variants": []
   },
   "sheets": [
